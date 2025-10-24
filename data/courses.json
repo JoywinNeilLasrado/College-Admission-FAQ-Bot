@@ -1,0 +1,27 @@
+[
+    {
+        "name": "B.Tech",
+        "desc": "Bachelor of Technology - 4 years.",
+        "url": "https://www.college.edu/courses/btech"
+    },
+    {
+        "name": "B.Sc",
+        "desc": "Bachelor of Science - 3 years.",
+        "url": "https://www.college.edu/courses/bsc"
+    },
+    {
+        "name": "MBA",
+        "desc": "Master of Business Administration - 2 years.",
+        "url": "https://www.college.edu/courses/mba"
+    },
+    {
+        "name": "M.Sc",
+        "desc": "Master of Science - 2 years.",
+        "url": "https://www.college.edu/courses/msc"
+    },
+    {
+        "name": "PhD",
+        "desc": "Doctor of Philosophy - 3-5 years.",
+        "url": "https://www.college.edu/courses/phd"
+    }
+]
