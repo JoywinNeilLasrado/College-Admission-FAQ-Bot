@@ -1,0 +1,51 @@
+# ======================
+# Environment & Secrets
+# ======================
+.env
+*.env
+
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ======================
+# Node.js
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ======================
+# Editors & OS files
+# ======================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ======================
+# Build / Dist
+# ======================
+dist/
+build/
+out/
